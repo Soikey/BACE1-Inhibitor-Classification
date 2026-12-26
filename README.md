@@ -58,4 +58,4 @@ The curated data (and results derived from them) are derived from ChEMBL, which 
 
 ## Citation
 
-> Tabassum, M., Shadid, M. A. H., Youssouf, N. (2026). *BACE1 classification: curated datasets, split indices, core code, tuning logs, attribution tables and per-seed results* (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> Tabassum, M., Shadid, M. A. H., Youssouf, N. (2026). *BACE1 classification: curated datasets, split indices, core code, tuning logs, attribution tables and per-seed results* (v1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25646209
