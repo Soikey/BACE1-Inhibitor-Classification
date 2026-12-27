@@ -1,0 +1,69 @@
+{
+  "target": "CHEMBL4822",
+  "chembl_status": {
+    "activities": 24527044,
+    "chembl_db_version": "ChEMBL_37",
+    "chembl_release_date": "2026-05-01",
+    "compound_records": 3824604,
+    "disinct_compounds": 2921148,
+    "publications": 101100,
+    "status": "UP",
+    "targets": 18552
+  },
+  "retrieved": "2026-09-09",
+  "active_cut": 6.0,
+  "inactive_cut": 5.0,
+  "steps": [
+    {
+      "step": "fetched IC50 activities",
+      "before": 13777,
+      "after": 13777,
+      "removed": 0,
+      "note": "target=CHEMBL4822"
+    },
+    {
+      "step": "units == nM",
+      "before": 13777,
+      "after": 13614,
+      "removed": 163,
+      "note": ""
+    },
+    {
+      "step": "usable relation",
+      "before": 13614,
+      "after": 13541,
+      "removed": 73,
+      "note": "kept 630 censored records that are informative"
+    },
+    {
+      "step": "valid positive value",
+      "before": 13541,
+      "after": 13541,
+      "removed": 0,
+      "note": ""
+    },
+    {
+      "step": "has SMILES",
+      "before": 13541,
+      "after": 13539,
+      "removed": 2,
+      "note": ""
+    },
+    {
+      "step": "standardized OK",
+      "before": 13539,
+      "after": 13539,
+      "removed": 0,
+      "note": "salt strip, normalize, neutralize"
+    },
+    {
+      "step": "dedup by InChIKey",
+      "before": 13539,
+      "after": 8739,
+      "removed": 4800,
+      "note": "replicates -> median pIC50"
+    }
+  ],
+  "n_final": 8739,
+  "sha256_curated": "9719d2d7b482a9b6fbebb73a09d0159cb533238eabad253b7e2aba078c48b22b"
+}

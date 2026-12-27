@@ -1,0 +1,20 @@
+{
+  "scheme": "intermediate_as_inactive",
+  "split": "random",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "share_of_total_abs_shap": {
+    "ECFP bits": 0.3934789934212222,
+    "descriptors": 0.6065210065787777
+  },
+  "additivity_max_abs_error": 9.280995527660707e-09,
+  "stability": {
+    "spearman_mean_abs_shap": 0.7750021710264798,
+    "topk_overlap": 0.6833333333333332,
+    "k": 20
+  },
+  "expected_value_logodds_seed0": 2.0402918625178343
+}
